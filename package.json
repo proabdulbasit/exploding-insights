@@ -4,9 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node initiate && vite",
-    "build": "node initiate && vite build",
-    "build:dev": "node initiate && vite build --mode development",
+    "dev": "node initiate && node initiate && vite",
+    "build": "node initiate && node initiate && vite build",
+    "build:dev": "node initiate && node initiate && vite build --mode development",
     "lint": "eslint .",
     "preview": "vite preview"
   },
